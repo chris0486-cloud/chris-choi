@@ -483,17 +483,17 @@ const config = {
   meta: {
     title: "국면 판단 대시보드: 한눈에 보는 현재 위치",
     subtitle: "성장·물가 국면 매트릭스와 7개 핵심 지표의 위험 구간을 통해 현재 매크로 사이클 위치를 진단합니다.",
-    asOf: "2026.11 기준",
+    asOf: "2026.12 기준",
     org: "Macro Strategy Team",
     page: "1 / 1",
-    source: "출처: Trading Economics, BLS, S&P Global, FRED, Cboe, ICE · 2026.11 기준 · 구간 경계는 내부 운용 기준(안)"
+    source: "출처: Trading Economics, BLS, S&P Global, FRED, Cboe, ICE · 2026.12 기준 · 구간 경계는 내부 운용 기준(안)"
   },
 
   quadrant: {
     // 0~100 정규화 좌표계 (x: 물가 좌0→우100, y: 성장 아래0→위100)
     current: { x: 58, y: 35 },
     arrowTo: { x: 34, y: 60 },
-    caption: "현재(2026.11) 물가 정점 통과 → 봄·인컴 국면으로 이동 중"
+    caption: "현재(2026.12) 물가 정점 통과 → 봄·인컴 국면으로 이동 중"
   },
 
   indicators: [
@@ -505,7 +505,7 @@ const config = {
     },
     {
       label: "10Y-2Y 금리차",
-      min: -1.5, max: 2.0, value: 0.25, asOf: "2026-11-27", unit: "%p", direction: "asc",
+      min: -1.5, max: 2.0, value: 0.19, asOf: "2026-11-30", unit: "%p", direction: "asc",
       zoneBoundaries: [0, 0.5],
       history: [
       { d: "2016-11", v: 1.26 },
@@ -628,7 +628,7 @@ const config = {
       { d: "2026-08", v: 0.41 },
       { d: "2026-09", v: 0.41 },
       { d: "2026-10", v: 0.38 },
-      { d: "2026-11", v: 0.25 }
+      { d: "2026-11", v: 0.19 }
     ]
     },
     {
@@ -758,7 +758,7 @@ const config = {
     },
     {
       label: "美 10년 국채금리",
-      min: 2, max: 7, value: 4.85, asOf: "2026-11-25", unit: "%", direction: "desc",
+      min: 2, max: 7, value: 4.93, asOf: "2026-11-30", unit: "%", direction: "desc",
       zoneBoundaries: [4.0, 5.5],
       history: [
       { d: "2016-11", v: 2.37 },
@@ -881,12 +881,12 @@ const config = {
       { d: "2026-08", v: 4.75 },
       { d: "2026-09", v: 5.29 },
       { d: "2026-10", v: 4.94 },
-      { d: "2026-11", v: 4.85 }
+      { d: "2026-11", v: 4.93 }
     ]
     },
     {
       label: "하이일드 스프레드",
-      min: 2, max: 10, value: 3.68, asOf: "2026-11-27", unit: "%p", direction: "desc",
+      min: 2, max: 10, value: 3.6, asOf: "2026-11-30", unit: "%p", direction: "desc",
       zoneBoundaries: [4, 6],
       history: [
       { d: "2023-12", v: 3.39 },
@@ -924,12 +924,12 @@ const config = {
       { d: "2026-08", v: 2.63 },
       { d: "2026-09", v: 3.12 },
       { d: "2026-10", v: 3.44 },
-      { d: "2026-11", v: 3.68 }
+      { d: "2026-11", v: 3.6 }
     ]
     },
     {
       label: "VIX",
-      min: 10, max: 60, value: 23.81, asOf: "2026-11-27", unit: "", direction: "desc",
+      min: 10, max: 60, value: 21.96, asOf: "2026-11-30", unit: "", direction: "desc",
       zoneBoundaries: [20, 30],
       history: [
       { d: "2016-11", v: 13.33 },
@@ -1052,7 +1052,7 @@ const config = {
       { d: "2026-08", v: 14.92 },
       { d: "2026-09", v: 16.34 },
       { d: "2026-10", v: 19.42 },
-      { d: "2026-11", v: 23.81 }
+      { d: "2026-11", v: 21.96 }
     ]
     },
     {
